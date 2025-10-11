@@ -4,7 +4,6 @@ let res=document.getElementById("div1");
 btn.addEventListener("click",getdata);
 async function getdata(){
     let city=document.getElementById("input1").value;
-        const apikey= "eaf3e69c21c461aa796bdf5cace64b9d";
 
     const url=`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apikey}&units=metric`;
 if(city===""){
@@ -32,4 +31,5 @@ catch(error){
     res.innerHTML=`<p>${error.message}</p>`;
 } 
   
+
 }
